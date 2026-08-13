@@ -1,0 +1,317 @@
+{
+  "heading": "G6_Plotting The Points",
+  "topics": [
+    {
+      "heading": "Plotting The Points",
+      "questions": [
+
+
+
+  {
+    "questionNo": 1,
+    "question": [
+      "A butterfly starts at <b>point P(−2, −3) </b>on the coordinate plane. It flies <b>5 units right, 4 units up, </b>and then<b> 1 unit left</b>. Where does it finally land?"
+    ],
+    "options": [
+      { "text": "(2, 1)" },
+      { "text": "(3, 1)" },
+      { "text": "(2, −2)" },
+      { "text": "(3, −2)" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/19.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A robotic cat moves on the coordinate grid. It starts from<b> Q(4, −2). </b>It moves <b>3 units left, 5 units up,</b> and then <b>2 units</b> right to reach a charging station. What are the final coordinates?"
+    ],
+    "options": [
+      { "text": "(2 3)" },
+      { "text": "(2, 3)" },
+      { "text": "(3, 3)" },
+      { "text": "(5, 3)" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/21.png"
+  },
+  {
+    "questionNo": 3,
+    "type": "graph",
+    "question": ["Plot the point (4, 4) on the coordinate plane."],
+    "graph": { "xMin": -5, "xMax": 5, "yMin": -5, "yMax": 5,"cellSize": 42, "points": [[4, 4]] }
+  },
+  {
+    "questionNo": 4,
+    "type": "graph",
+    "question": ["Plot the point (0, −5) on the coordinate plane."],
+    "graph": { "xMin": -6, "xMax": 6, "yMin": -6, "yMax": 6,"cellSize": 42, "points": [[0, -5]] }
+  },
+  {
+    "questionNo": 5,
+    "type": "graph",
+    "question": ["Plot the point (−3, 0) on the coordinate plane."],
+    "graph": { "xMin": -5, "xMax": 5, "yMin": -5, "yMax": 5,"cellSize": 42, "points": [[-3, 0]] }
+  },
+  {
+    "questionNo": 6,
+    "question": ["What object is located at (−3, 2)?"],
+    "options": [
+      { "text": "Clock Tower" },
+      { "text": "Food Stall" },
+      { "text": "Flagpole" },
+      { "text": "Restroom" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which location lies directly to the right of the origin?"],
+    "options": [
+      { "text": "Playground" },
+      { "text": "Clock Tower" },
+      { "text": "Flagpole" },
+      { "text": "Food Stall" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 8,
+    "question": ["What object is placed at (0, −4)?"],
+    "options": [
+      { "text": "Food Stall" },
+      { "text": "Restroom" },
+      { "text": "Playground" },
+      { "text": "Flagpole" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["What object is at (−1, −3)?"],
+    "options": [
+      { "text": "Playground" },
+      { "text": "Restroom" },
+      { "text": "Clock Tower" },
+      { "text": "Food Stall" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/30.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which object is located in Quadrant I?"],
+    "options": [
+      { "text": "Flagpole" },
+      { "text": "Playground" },
+      { "text": "Restroom" },
+      { "text": "Food Stall" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/31.png"
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The point (0, 4) needs to be plotted on the grid. Ali and Lina try to place it.<br>",
+      "Who placed the point correctly?"
+    ],
+    "options": [
+      { "text": "Only Ali" },
+      { "text": "Only Lina" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/32.png"
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "The point (−1, −4) needs to be plotted on the grid.<br>",
+      "Who placed the point correctly?"
+    ],
+    "options": [
+      { "text": "Only Sana" },
+      { "text": "Only Kabir" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/33.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "The point (3, 2) needs to be plotted on the grid. Riya and Aarav try to plot it.<br>",
+      "Who placed the point correctly?"
+    ],
+    "options": [
+      { "text": "Only Riya" },
+      { "text": "Only Aarav" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The point (2, -1) needs to be plotted on the grid. Fatima and Hamza try to locate it.<br>",
+      "Who placed the point correctly?"
+    ],
+    "options": [
+      { "text": "Only Fatima" },
+      { "text": "Only Hamza" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/35.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["If a straight line is drawn from (−5, −5) to (4,4), which two objects does it connect?"],
+    "options": [
+      { "text": "Pizza and Teddy Bear" },
+      { "text": "Apple and Balloon" },
+      { "text": "Ice Cube and Teddy Bear" },
+      { "text": "Ice Cube and Balloon" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/36.png"
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which two objects would be connected by a straight line from (4, −5) to (0, 0)?"],
+    "options": [
+      { "text": "Pizza and Teddy Bear" },
+      { "text": "Balloon and Ice Cube" },
+      { "text": "Pizza and Ice Cube" },
+      { "text": "Balloon and Apple" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/37.png"
+  },
+  {
+    "questionNo": 17,
+    "question": ["A tower is marked at (−5, 2). Which quadrant is it in?"],
+    "options": [
+      { "text": "Quadrant I" },
+      { "text": "Quadrant II" },
+      { "text": "Quadrant III" },
+      { "text": "Quadrant IV" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which of the following lies on the y-axis?"],
+    "options": [
+      { "text": "(4, 1)" },
+      { "text": "(0, −4)" },
+      { "text": "(3, 3)" },
+      { "text": "(−2, 0)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["A clock is hung at point (0, 4) on the classroom grid. Where is it located?"],
+    "options": [
+      { "text": "4 units above the origin on the y-axis" },
+      { "text": "4 units left of the origin on the x-axis" },
+      { "text": "4 units below the origin on the y-axis" },
+      { "text": "At the origin" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": ["A food stall is 2 units right and 4 units up from the origin. Which point represents it?"],
+    "options": [
+      { "text": "(−2, 4)" },
+      { "text": "(4, −2)" },
+      { "text": "(2, 4)" },
+      { "text": "(−4, −2)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": ["A flag post is located 3 units left and 3 units down from the origin. Which point is it?"],
+    "options": [
+      { "text": "(3, 3)" },
+      { "text": "(−3, −3)" },
+      { "text": "(−3, 3)" },
+      { "text": "(3, −3)" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": ["A garbage bin is placed 6 units to the left and 3 units down from the origin. What are its coordinates?"],
+    "options": [
+      { "text": "(3, −6)" },
+      { "text": "(−3, −6)" },
+      { "text": "(−6, −3)" },
+      { "text": "(6, 3)" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "If it takes <b>1 minute to walk one block</b>, how long will it take to reach the Quality Lab from the Control Room?<br>",
+      "(<i><b>Note:</b> You can move only in straight lines (up, down, left, right). Diagonal movement is not allowed. Always choose the shortest path.)</i>"
+    ],
+    "options": [
+      { "text": "5 minutes" },
+      { "text": "6 minutes" },
+      { "text": "7 minutes" },
+      { "text": "4 minutes" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/38.png"
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "If it takes <b>4 minutes to walk one block</b>, how long will it take to reach the Sugar Storage from the Chocolate Refiner?<br>",
+      "(<i><b>Note:</b> You can move only in straight lines (up, down, left, right). Diagonal movement is not allowed. Always choose the shortest path.)</i>"
+    ],
+    "options": [
+      { "text": "12 minutes" },
+      { "text": "18 minutes" },
+      { "text": "20 minutes" },
+      { "text": "24 minutes" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/39.png"
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "If it takes <b>6 minutes to walk one block</b>, how long will it take to reach the Mixing Unit from the Cooling Station?<br>",
+      "(<i><b>Note:</b> You can move only in straight lines (up, down, left, right). Diagonal movement is not allowed. Always choose the shortest path.)</i>"
+    ],
+    "options": [
+      { "text": "30 minutes" },
+      { "text": "25 minutes" },
+      { "text": "20 minutes" },
+      { "text": "35 minutes" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/40.png"
+  }
+
+
+
+      ]
+    }
+  ]
+}
